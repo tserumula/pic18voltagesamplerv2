@@ -1,0 +1,697 @@
+[p GLOBOPT AUTOSTATIC IEEE_FLT IEEE_DBL LFSROK EMI_WORD ]
+[d version 1.1 ]
+[d edition pro ]
+[d chip 18F14K50 ]
+[d frameptr 4065 ]
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+"4 /opt/microchip/xc8/v2.50/pic/sources/c99/common/fleq.c
+[v ___fleq __fleq `(b  1 e 0 0 ]
+"4 /opt/microchip/xc8/v2.50/pic/sources/c99/common/flge.c
+[v ___flge __flge `(b  1 e 0 0 ]
+"62 /opt/microchip/xc8/v2.50/pic/sources/c99/common/float.c
+[v ___ftpack __ftpack `(f  1 e 4 0 ]
+"43 /opt/microchip/xc8/v2.50/pic/sources/c99/common/fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+"86 /opt/microchip/xc8/v2.50/pic/sources/c99/common/ftadd.c
+[v ___ftadd __ftadd `(f  1 e 4 0 ]
+"54 /opt/microchip/xc8/v2.50/pic/sources/c99/common/ftdiv.c
+[v ___ftdiv __ftdiv `(f  1 e 4 0 ]
+"62 /opt/microchip/xc8/v2.50/pic/sources/c99/common/ftmul.c
+[v ___ftmul __ftmul `(f  1 e 4 0 ]
+"19 /opt/microchip/xc8/v2.50/pic/sources/c99/common/ftsub.c
+[v ___ftsub __ftsub `(f  1 e 4 0 ]
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+"10 /opt/microchip/xc8/v2.50/pic/sources/c99/common/sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+"245
+[v ___flsub __flsub `(d  1 e 4 0 ]
+"11 /opt/microchip/xc8/v2.50/pic/sources/c99/common/sprcdiv.c
+[v ___fldiv __fldiv `(d  1 e 4 0 ]
+"8 /opt/microchip/xc8/v2.50/pic/sources/c99/common/sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+"15 /opt/microchip/xc8/v2.50/pic/sources/c99/common/Umul32.c
+[v ___lmul __lmul `(ul  1 e 4 0 ]
+"91 /opt/microchip/xc8/v2.50/pic/sources/c99/common/Umul64.c
+[v ___omul __omul `(uo  1 e 8 0 ]
+"10 /opt/microchip/xc8/v2.50/pic/sources/c99/common/xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+"8 /home/thabang/Embedded/MPLABXProjects/PIC18VoltageSamplerV2.X/lcd.c
+[v _LCD_PulseEnable LCD_PulseEnable `(v  1 s 1 LCD_PulseEnable ]
+"15
+[v _LCD_SendNibble LCD_SendNibble `(v  1 s 1 LCD_SendNibble ]
+"23
+[v _LCD_SendByte LCD_SendByte `(v  1 s 1 LCD_SendByte ]
+"32
+[v _LCD_Init LCD_Init `(v  1 e 1 0 ]
+"72
+[v _LCD_Cmd LCD_Cmd `(v  1 e 1 0 ]
+"79
+[v _LCD_WriteChar LCD_WriteChar `(v  1 e 1 0 ]
+"83
+[v _LCD_WriteString LCD_WriteString `(v  1 e 1 0 ]
+"89
+[v _LCD_SetCursor LCD_SetCursor `(v  1 e 1 0 ]
+"103
+[v _LCD_Clear LCD_Clear `(v  1 e 1 0 ]
+"122
+[v _LCD_IntToStr LCD_IntToStr `(v  1 e 1 0 ]
+"161
+[v _LCD_DisplayFixedPoint LCD_DisplayFixedPoint `(v  1 e 1 0 ]
+"123 /home/thabang/Embedded/MPLABXProjects/PIC18VoltageSamplerV2.X/newmain.c
+[v _ISR ISR `IIH(v  1 e 1 0 ]
+"165
+[v _main main `(v  1 e 1 0 ]
+"311
+[v _setupADC setupADC `(v  1 e 1 0 ]
+"317
+[v _setButtonInterrupt setButtonInterrupt `(v  1 e 1 0 ]
+"334
+[v _setupEUSART setupEUSART `(v  1 e 1 0 ]
+"362
+[v _EUSART_TransmitChar EUSART_TransmitChar `(v  1 e 1 0 ]
+"367
+[v _EUSART_TransmitString EUSART_TransmitString `(v  1 e 1 0 ]
+"374
+[v _adcSampling adcSampling `(v  1 e 1 0 ]
+"397
+[v _getScaledADCVoltage getScaledADCVoltage `(d  1 e 4 0 ]
+"403
+[v _buildUARTString buildUARTString `(v  1 e 1 0 ]
+"2127 /opt/microchip/mplabx/v6.20/packs/Microchip/PIC18F-K_DFP/1.13.292/xc8/pic/include/proc/pic18f14k50.h
+[v _ANSEL ANSEL `VEuc  1 e 1 @3966 ]
+[s S145 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 ANS3 1 0 :1:3 
+`uc 1 ANS4 1 0 :1:4 
+`uc 1 ANS5 1 0 :1:5 
+`uc 1 ANS6 1 0 :1:6 
+`uc 1 ANS7 1 0 :1:7 
+]
+"2142
+[u S152 . 1 `S145 1 . 1 0 ]
+[v _ANSELbits ANSELbits `VES152  1 e 1 @3966 ]
+[s S338 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 LATA4 1 0 :1:4 
+`uc 1 LATA5 1 0 :1:5 
+]
+"2728
+[s S342 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 LA4 1 0 :1:4 
+`uc 1 LA5 1 0 :1:5 
+]
+[u S346 . 1 `S338 1 . 1 0 `S342 1 . 1 0 ]
+[v _LATAbits LATAbits `VES346  1 e 1 @3977 ]
+[s S234 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 LATB4 1 0 :1:4 
+`uc 1 LATB5 1 0 :1:5 
+`uc 1 LATB6 1 0 :1:6 
+`uc 1 LATB7 1 0 :1:7 
+]
+"2774
+[s S240 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 LB4 1 0 :1:4 
+`uc 1 LB5 1 0 :1:5 
+`uc 1 LB6 1 0 :1:6 
+`uc 1 LB7 1 0 :1:7 
+]
+[u S246 . 1 `S234 1 . 1 0 `S240 1 . 1 0 ]
+[v _LATBbits LATBbits `VES246  1 e 1 @3978 ]
+[s S194 . 1 `uc 1 LATC0 1 0 :1:0 
+`uc 1 LATC1 1 0 :1:1 
+`uc 1 LATC2 1 0 :1:2 
+`uc 1 LATC3 1 0 :1:3 
+`uc 1 LATC4 1 0 :1:4 
+`uc 1 LATC5 1 0 :1:5 
+`uc 1 LATC6 1 0 :1:6 
+`uc 1 LATC7 1 0 :1:7 
+]
+"2846
+[s S203 . 1 `uc 1 LC0 1 0 :1:0 
+`uc 1 LC1 1 0 :1:1 
+`uc 1 LC2 1 0 :1:2 
+`uc 1 LC3 1 0 :1:3 
+`uc 1 LC4 1 0 :1:4 
+`uc 1 LC5 1 0 :1:5 
+`uc 1 LC6 1 0 :1:6 
+`uc 1 LC7 1 0 :1:7 
+]
+[u S212 . 1 `S194 1 . 1 0 `S203 1 . 1 0 ]
+[v _LATCbits LATCbits `VES212  1 e 1 @3979 ]
+"2931
+[v _TRISA TRISA `VEuc  1 e 1 @3986 ]
+[s S166 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 TRISB4 1 0 :1:4 
+`uc 1 TRISB5 1 0 :1:5 
+`uc 1 TRISB6 1 0 :1:6 
+`uc 1 TRISB7 1 0 :1:7 
+]
+"3039
+[s S172 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 RB4 1 0 :1:4 
+`uc 1 RB5 1 0 :1:5 
+`uc 1 RB6 1 0 :1:6 
+`uc 1 RB7 1 0 :1:7 
+]
+[u S178 . 1 `S166 1 . 1 0 `S172 1 . 1 0 ]
+[v _TRISBbits TRISBbits `VES178  1 e 1 @3987 ]
+[s S105 . 1 `uc 1 TRISC0 1 0 :1:0 
+`uc 1 TRISC1 1 0 :1:1 
+`uc 1 TRISC2 1 0 :1:2 
+`uc 1 TRISC3 1 0 :1:3 
+`uc 1 TRISC4 1 0 :1:4 
+`uc 1 TRISC5 1 0 :1:5 
+`uc 1 TRISC6 1 0 :1:6 
+`uc 1 TRISC7 1 0 :1:7 
+]
+"3175
+[s S114 . 1 `uc 1 RC0 1 0 :1:0 
+`uc 1 RC1 1 0 :1:1 
+`uc 1 RC2 1 0 :1:2 
+`uc 1 RC3 1 0 :1:3 
+`uc 1 RC4 1 0 :1:4 
+`uc 1 RC5 1 0 :1:5 
+`uc 1 RC6 1 0 :1:6 
+`uc 1 RC7 1 0 :1:7 
+]
+[u S123 . 1 `S105 1 . 1 0 `S114 1 . 1 0 ]
+[v _TRISCbits TRISCbits `VES123  1 e 1 @3988 ]
+[s S519 . 1 `uc 1 RX9D 1 0 :1:0 
+`uc 1 OERR 1 0 :1:1 
+`uc 1 FERR 1 0 :1:2 
+`uc 1 ADDEN 1 0 :1:3 
+`uc 1 CREN 1 0 :1:4 
+`uc 1 SREN 1 0 :1:5 
+`uc 1 RX9 1 0 :1:6 
+`uc 1 SPEN 1 0 :1:7 
+]
+"4029
+[s S528 . 1 `uc 1 . 1 0 :3:0 
+`uc 1 ADEN 1 0 :1:3 
+]
+[s S531 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 SRENA 1 0 :1:5 
+]
+[s S534 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC8_9 1 0 :1:6 
+]
+[s S537 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 RC9 1 0 :1:6 
+]
+[s S540 . 1 `uc 1 RCD8 1 0 :1:0 
+]
+[u S542 . 1 `S519 1 . 1 0 `S528 1 . 1 0 `S531 1 . 1 0 `S534 1 . 1 0 `S537 1 . 1 0 `S540 1 . 1 0 ]
+[v _RCSTAbits RCSTAbits `VES542  1 e 1 @4011 ]
+[s S467 . 1 `uc 1 TX9D 1 0 :1:0 
+`uc 1 TRMT 1 0 :1:1 
+`uc 1 BRGH 1 0 :1:2 
+`uc 1 SENDB 1 0 :1:3 
+`uc 1 SYNC 1 0 :1:4 
+`uc 1 TXEN 1 0 :1:5 
+`uc 1 TX9 1 0 :1:6 
+`uc 1 CSRC 1 0 :1:7 
+]
+"4237
+[s S476 . 1 `uc 1 TX9D1 1 0 :1:0 
+`uc 1 TRMT1 1 0 :1:1 
+`uc 1 BRGH1 1 0 :1:2 
+`uc 1 SENDB1 1 0 :1:3 
+`uc 1 SYNC1 1 0 :1:4 
+`uc 1 TXEN1 1 0 :1:5 
+`uc 1 TX91 1 0 :1:6 
+`uc 1 CSRC1 1 0 :1:7 
+]
+[s S485 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 TX8_9 1 0 :1:6 
+]
+[s S488 . 1 `uc 1 TXD8 1 0 :1:0 
+]
+[u S490 . 1 `S467 1 . 1 0 `S476 1 . 1 0 `S485 1 . 1 0 `S488 1 . 1 0 ]
+[v _TXSTAbits TXSTAbits `VES490  1 e 1 @4012 ]
+"4454
+[v _TXREG TXREG `VEuc  1 e 1 @4013 ]
+"4478
+[v _SPBRG SPBRG `VEuc  1 e 1 @4015 ]
+[s S424 . 1 `uc 1 ABDEN 1 0 :1:0 
+`uc 1 WUE 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 BRG16 1 0 :1:3 
+`uc 1 CKTXP 1 0 :1:4 
+`uc 1 DTRXP 1 0 :1:5 
+`uc 1 RCIDL 1 0 :1:6 
+`uc 1 ABDOVF 1 0 :1:7 
+]
+"4811
+[s S433 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 SCKP 1 0 :1:4 
+]
+[s S436 . 1 `uc 1 . 1 0 :5:0 
+`uc 1 RXCKP 1 0 :1:5 
+]
+[s S439 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 W4E 1 0 :1:1 
+]
+[u S442 . 1 `S424 1 . 1 0 `S433 1 . 1 0 `S436 1 . 1 0 `S439 1 . 1 0 ]
+[v _BAUDCONbits BAUDCONbits `VES442  1 e 1 @4024 ]
+"5424
+[v _ADCON2 ADCON2 `VEuc  1 e 1 @4032 ]
+"5495
+[v _ADCON1 ADCON1 `VEuc  1 e 1 @4033 ]
+"5542
+[v _ADCON0 ADCON0 `VEuc  1 e 1 @4034 ]
+[s S574 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO_NOT_DONE 1 0 :1:1 
+]
+"5586
+[s S577 . 1 `uc 1 ADON 1 0 :1:0 
+`uc 1 GO_nDONE 1 0 :1:1 
+`uc 1 CHS 1 0 :4:2 
+]
+[s S581 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO 1 0 :1:1 
+`uc 1 CHS0 1 0 :1:2 
+`uc 1 CHS1 1 0 :1:3 
+`uc 1 CHS2 1 0 :1:4 
+`uc 1 CHS3 1 0 :1:5 
+]
+[s S588 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 DONE 1 0 :1:1 
+]
+[s S591 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 NOT_DONE 1 0 :1:1 
+]
+[s S594 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 nDONE 1 0 :1:1 
+]
+[s S597 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GO_DONE 1 0 :1:1 
+]
+[s S600 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 GODONE 1 0 :1:1 
+]
+[u S603 . 1 `S574 1 . 1 0 `S577 1 . 1 0 `S581 1 . 1 0 `S588 1 . 1 0 `S591 1 . 1 0 `S594 1 . 1 0 `S597 1 . 1 0 `S600 1 . 1 0 ]
+[v _ADCON0bits ADCON0bits `VES603  1 e 1 @4034 ]
+"5668
+[v _ADRESL ADRESL `VEuc  1 e 1 @4035 ]
+"5675
+[v _ADRESH ADRESH `VEuc  1 e 1 @4036 ]
+[s S64 . 1 `uc 1 SCS0 1 0 :1:0 
+`uc 1 SCS1 1 0 :1:1 
+`uc 1 IOFS 1 0 :1:2 
+`uc 1 OSTS 1 0 :1:3 
+`uc 1 IRCF 1 0 :3:4 
+`uc 1 IDLEN 1 0 :1:7 
+]
+"6578
+[s S71 . 1 `uc 1 . 1 0 :4:0 
+`uc 1 IRCF0 1 0 :1:4 
+`uc 1 IRCF1 1 0 :1:5 
+`uc 1 IRCF2 1 0 :1:6 
+]
+[s S76 . 1 `uc 1 SCS 1 0 :1:0 
+]
+[u S78 . 1 `S64 1 . 1 0 `S71 1 . 1 0 `S76 1 . 1 0 ]
+[v _OSCCONbits OSCCONbits `VES78  1 e 1 @4051 ]
+[s S24 . 1 `uc 1 INT1IF 1 0 :1:0 
+`uc 1 INT2IF 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 INT1IE 1 0 :1:3 
+`uc 1 INT2IE 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 INT1IP 1 0 :1:6 
+`uc 1 INT2IP 1 0 :1:7 
+]
+"7009
+[s S33 . 1 `uc 1 INT1F 1 0 :1:0 
+`uc 1 INT2F 1 0 :1:1 
+`uc 1 . 1 0 :1:2 
+`uc 1 INT1E 1 0 :1:3 
+`uc 1 INT2E 1 0 :1:4 
+`uc 1 . 1 0 :1:5 
+`uc 1 INT1P 1 0 :1:6 
+`uc 1 INT2P 1 0 :1:7 
+]
+[u S42 . 1 `S24 1 . 1 0 `S33 1 . 1 0 ]
+[v _INTCON3bits INTCON3bits `VES42  1 e 1 @4080 ]
+[s S389 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 NOT_RABPU 1 0 :1:7 
+]
+"7099
+[s S392 . 1 `uc 1 RABIP 1 0 :1:0 
+`uc 1 . 1 0 :1:1 
+`uc 1 TMR0IP 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INTEDG2 1 0 :1:4 
+`uc 1 INTEDG1 1 0 :1:5 
+`uc 1 INTEDG0 1 0 :1:6 
+`uc 1 nRABPU 1 0 :1:7 
+]
+[s S401 . 1 `uc 1 . 1 0 :7:0 
+`uc 1 RABPU 1 0 :1:7 
+]
+[u S404 . 1 `S389 1 . 1 0 `S392 1 . 1 0 `S401 1 . 1 0 ]
+[v _INTCON2bits INTCON2bits `VES404  1 e 1 @4081 ]
+[s S274 . 1 `uc 1 RABIF 1 0 :1:0 
+`uc 1 INT0IF 1 0 :1:1 
+`uc 1 TMR0IF 1 0 :1:2 
+`uc 1 RABIE 1 0 :1:3 
+`uc 1 INT0IE 1 0 :1:4 
+`uc 1 TMR0IE 1 0 :1:5 
+`uc 1 PEIE_GIEL 1 0 :1:6 
+`uc 1 GIE_GIEH 1 0 :1:7 
+]
+"7176
+[s S283 . 1 `uc 1 . 1 0 :1:0 
+`uc 1 INT0F 1 0 :1:1 
+`uc 1 T0IF 1 0 :1:2 
+`uc 1 . 1 0 :1:3 
+`uc 1 INT0E 1 0 :1:4 
+`uc 1 T0IE 1 0 :1:5 
+`uc 1 PEIE 1 0 :1:6 
+`uc 1 GIE 1 0 :1:7 
+]
+[s S292 . 1 `uc 1 . 1 0 :6:0 
+`uc 1 GIEL 1 0 :1:6 
+`uc 1 GIEH 1 0 :1:7 
+]
+[u S296 . 1 `S274 1 . 1 0 `S283 1 . 1 0 `S292 1 . 1 0 ]
+[v _INTCONbits INTCONbits `VES296  1 e 1 @4082 ]
+"83 /home/thabang/Embedded/MPLABXProjects/PIC18VoltageSamplerV2.X/newmain.c
+[v _adcResult adcResult `us  1 e 2 0 ]
+"86
+[v _sampling sampling `uc  1 e 1 0 ]
+"91
+[v _turnOnDisplay turnOnDisplay `uc  1 e 1 0 ]
+"95
+[v _fsm_state fsm_state `uc  1 e 1 0 ]
+"99
+[v _adc_voltage adc_voltage `d  1 e 4 0 ]
+"100
+[v _scaled_adc_voltage scaled_adc_voltage `d  1 e 4 0 ]
+"102
+[v _c_target c_target `ui  1 e 2 0 ]
+"103
+[v _c_remainder c_remainder `ui  1 e 2 0 ]
+"104
+[v _c_number c_number `ui  1 e 2 0 ]
+"106
+[v _uart_buffer uart_buffer `[30]uc  1 e 30 0 ]
+"107
+[v _button_counter button_counter `ui  1 e 2 0 ]
+"165
+[v _main main `(v  1 e 1 0 ]
+{
+"308
+} 0
+"334
+[v _setupEUSART setupEUSART `(v  1 e 1 0 ]
+{
+"359
+} 0
+"311
+[v _setupADC setupADC `(v  1 e 1 0 ]
+{
+"315
+} 0
+"317
+[v _setButtonInterrupt setButtonInterrupt `(v  1 e 1 0 ]
+{
+"332
+} 0
+"403
+[v _buildUARTString buildUARTString `(v  1 e 1 0 ]
+{
+"446
+[v buildUARTString@tempInt_821 tempInt `i  1 a 2 34 ]
+"445
+[v buildUARTString@j_820 j `i  1 a 2 32 ]
+"418
+[v buildUARTString@tempInt tempInt `i  1 a 2 30 ]
+"417
+[v buildUARTString@j j `i  1 a 2 28 ]
+"404
+[v buildUARTString@temp temp `[20]uc  1 a 20 0 ]
+"405
+[v buildUARTString@i i `i  1 a 2 44 ]
+"463
+[v buildUARTString@tempVal tempVal `us  1 a 2 42 ]
+"437
+[v buildUARTString@fracPart2 fracPart2 `i  1 a 2 40 ]
+"409
+[v buildUARTString@fracPart1 fracPart1 `i  1 a 2 38 ]
+"464
+[v buildUARTString@j_823 j `i  1 a 2 36 ]
+"436
+[v buildUARTString@intPart2 intPart2 `i  1 a 2 26 ]
+"408
+[v buildUARTString@intPart1 intPart1 `i  1 a 2 24 ]
+"403
+[v buildUARTString@buffer buffer `*.30uc  1 p 1 73 ]
+[v buildUARTString@value1 value1 `d  1 p 4 74 ]
+[v buildUARTString@value2 value2 `d  1 p 4 78 ]
+[v buildUARTString@value3 value3 `us  1 p 2 82 ]
+"481
+} 0
+"245 /opt/microchip/xc8/v2.50/pic/sources/c99/common/sprcadd.c
+[v ___flsub __flsub `(d  1 e 4 0 ]
+{
+[v ___flsub@b b `d  1 p 4 30 ]
+[v ___flsub@a a `d  1 p 4 34 ]
+"250
+} 0
+"374 /home/thabang/Embedded/MPLABXProjects/PIC18VoltageSamplerV2.X/newmain.c
+[v _adcSampling adcSampling `(v  1 e 1 0 ]
+{
+"394
+} 0
+"397
+[v _getScaledADCVoltage getScaledADCVoltage `(d  1 e 4 0 ]
+{
+[v getScaledADCVoltage@adc_val adc_val `d  1 p 4 63 ]
+"400
+} 0
+"8 /opt/microchip/xc8/v2.50/pic/sources/c99/common/sprcmul.c
+[v ___flmul __flmul `(d  1 e 4 0 ]
+{
+[s S1248 . 4 `uc 1 a 1 0 `uc 1 b 1 1 `uc 1 c 1 2 `uc 1 d 1 3 ]
+"13
+[s S1253 . 4 `s 1 wordA 2 0 `s 1 wordB 2 2 ]
+[u S1256 . 4 `l 1 i 4 0 `d 1 f 4 0 `S1248 1 fAsBytes 4 0 `S1253 1 fAsWords 4 0 ]
+[v ___flmul@prod prod `S1256  1 a 4 57 ]
+"12
+[v ___flmul@grs grs `ul  1 a 4 51 ]
+[s S1324 . 2 `uc 1 a 1 0 `uc 1 b 1 1 ]
+"14
+[u S1327 . 2 `s 1 i 2 0 `us 1 n 2 0 `S1324 1 nAsBytes 2 0 ]
+[v ___flmul@temp temp `S1327  1 a 2 61 ]
+"10
+[v ___flmul@bexp bexp `uc  1 a 1 56 ]
+"11
+[v ___flmul@aexp aexp `uc  1 a 1 55 ]
+"9
+[v ___flmul@sign sign `uc  1 a 1 50 ]
+"8
+[v ___flmul@b b `d  1 p 4 38 ]
+[v ___flmul@a a `d  1 p 4 42 ]
+"205
+} 0
+"10 /opt/microchip/xc8/v2.50/pic/sources/c99/common/sprcadd.c
+[v ___fladd __fladd `(d  1 e 4 0 ]
+{
+"17
+[v ___fladd@grs grs `uc  1 a 1 29 ]
+"15
+[v ___fladd@bexp bexp `uc  1 a 1 28 ]
+"16
+[v ___fladd@aexp aexp `uc  1 a 1 27 ]
+"13
+[v ___fladd@signs signs `uc  1 a 1 26 ]
+"10
+[v ___fladd@b b `d  1 p 4 14 ]
+[v ___fladd@a a `d  1 p 4 18 ]
+"237
+} 0
+"10 /opt/microchip/xc8/v2.50/pic/sources/c99/common/xxtofl.c
+[v ___xxtofl __xxtofl `(d  1 e 4 0 ]
+{
+[v ___xxtofl@sign sign `uc  1 p 1 wreg ]
+"13
+[v ___xxtofl@arg arg `ul  1 a 4 10 ]
+"12
+[v ___xxtofl@exp exp `uc  1 a 1 9 ]
+"10
+[v ___xxtofl@sign sign `uc  1 p 1 wreg ]
+[v ___xxtofl@val val `l  1 p 4 0 ]
+"15
+[v ___xxtofl@sign sign `uc  1 p 1 8 ]
+"44
+} 0
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/lwmod.c
+[v ___lwmod __lwmod `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwmod@counter counter `uc  1 a 1 4 ]
+"7
+[v ___lwmod@dividend dividend `ui  1 p 2 0 ]
+[v ___lwmod@divisor divisor `ui  1 p 2 2 ]
+"25
+} 0
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/lwdiv.c
+[v ___lwdiv __lwdiv `(ui  1 e 2 0 ]
+{
+"10
+[v ___lwdiv@quotient quotient `ui  1 a 2 4 ]
+"11
+[v ___lwdiv@counter counter `uc  1 a 1 6 ]
+"7
+[v ___lwdiv@dividend dividend `ui  1 p 2 0 ]
+[v ___lwdiv@divisor divisor `ui  1 p 2 2 ]
+"30
+} 0
+"43 /opt/microchip/xc8/v2.50/pic/sources/c99/common/fltol.c
+[v ___fltol __fltol `(l  1 e 4 0 ]
+{
+"45
+[v ___fltol@exp1 exp1 `uc  1 a 1 72 ]
+[v ___fltol@sign1 sign1 `uc  1 a 1 71 ]
+"43
+[v ___fltol@f1 f1 `d  1 p 4 63 ]
+"70
+} 0
+"4 /opt/microchip/xc8/v2.50/pic/sources/c99/common/flge.c
+[v ___flge __flge `(b  1 e 0 0 ]
+{
+[v ___flge@ff1 ff1 `d  1 p 4 0 ]
+[v ___flge@ff2 ff2 `d  1 p 4 4 ]
+"19
+} 0
+"89 /home/thabang/Embedded/MPLABXProjects/PIC18VoltageSamplerV2.X/lcd.c
+[v _LCD_SetCursor LCD_SetCursor `(v  1 e 1 0 ]
+{
+[v LCD_SetCursor@row row `uc  1 p 1 wreg ]
+"90
+[v LCD_SetCursor@address address `uc  1 a 1 8 ]
+"89
+[v LCD_SetCursor@row row `uc  1 p 1 wreg ]
+[v LCD_SetCursor@col col `uc  1 p 1 6 ]
+"93
+[v LCD_SetCursor@row row `uc  1 p 1 7 ]
+"101
+} 0
+"32
+[v _LCD_Init LCD_Init `(v  1 e 1 0 ]
+{
+"70
+} 0
+"161
+[v _LCD_DisplayFixedPoint LCD_DisplayFixedPoint `(v  1 e 1 0 ]
+{
+[v LCD_DisplayFixedPoint@integerPart integerPart `uc  1 p 1 wreg ]
+"162
+[v LCD_DisplayFixedPoint@buffer buffer `[6]uc  1 a 6 9 ]
+"161
+[v LCD_DisplayFixedPoint@integerPart integerPart `uc  1 p 1 wreg ]
+[v LCD_DisplayFixedPoint@fractionalPart fractionalPart `uc  1 p 1 8 ]
+"165
+[v LCD_DisplayFixedPoint@integerPart integerPart `uc  1 p 1 15 ]
+"179
+} 0
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/awmod.c
+[v ___awmod __awmod `(i  1 e 2 0 ]
+{
+"10
+[v ___awmod@sign sign `uc  1 a 1 5 ]
+[v ___awmod@counter counter `uc  1 a 1 4 ]
+"7
+[v ___awmod@dividend dividend `i  1 p 2 0 ]
+[v ___awmod@divisor divisor `i  1 p 2 2 ]
+"34
+} 0
+"7 /opt/microchip/xc8/v2.50/pic/sources/c99/common/awdiv.c
+[v ___awdiv __awdiv `(i  1 e 2 0 ]
+{
+"10
+[v ___awdiv@quotient quotient `i  1 a 2 6 ]
+"11
+[v ___awdiv@sign sign `uc  1 a 1 5 ]
+[v ___awdiv@counter counter `uc  1 a 1 4 ]
+"7
+[v ___awdiv@dividend dividend `i  1 p 2 0 ]
+[v ___awdiv@divisor divisor `i  1 p 2 2 ]
+"41
+} 0
+"83 /home/thabang/Embedded/MPLABXProjects/PIC18VoltageSamplerV2.X/lcd.c
+[v _LCD_WriteString LCD_WriteString `(v  1 e 1 0 ]
+{
+[v LCD_WriteString@str str `*.35Cuc  1 p 2 5 ]
+"87
+} 0
+"79
+[v _LCD_WriteChar LCD_WriteChar `(v  1 e 1 0 ]
+{
+[v LCD_WriteChar@data data `uc  1 p 1 wreg ]
+[v LCD_WriteChar@data data `uc  1 p 1 wreg ]
+[v LCD_WriteChar@data data `uc  1 p 1 4 ]
+"81
+} 0
+"103
+[v _LCD_Clear LCD_Clear `(v  1 e 1 0 ]
+{
+"106
+} 0
+"72
+[v _LCD_Cmd LCD_Cmd `(v  1 e 1 0 ]
+{
+[v LCD_Cmd@cmd cmd `uc  1 p 1 wreg ]
+[v LCD_Cmd@cmd cmd `uc  1 p 1 wreg ]
+[v LCD_Cmd@cmd cmd `uc  1 p 1 5 ]
+"77
+} 0
+"23
+[v _LCD_SendByte LCD_SendByte `(v  1 s 1 LCD_SendByte ]
+{
+[v LCD_SendByte@data data `uc  1 p 1 wreg ]
+[v LCD_SendByte@data data `uc  1 p 1 wreg ]
+[v LCD_SendByte@rs rs `uc  1 p 1 2 ]
+[v LCD_SendByte@data data `uc  1 p 1 3 ]
+"30
+} 0
+"15
+[v _LCD_SendNibble LCD_SendNibble `(v  1 s 1 LCD_SendNibble ]
+{
+[v LCD_SendNibble@nibble nibble `uc  1 p 1 wreg ]
+[v LCD_SendNibble@nibble nibble `uc  1 p 1 wreg ]
+[v LCD_SendNibble@nibble nibble `uc  1 p 1 1 ]
+"21
+} 0
+"8
+[v _LCD_PulseEnable LCD_PulseEnable `(v  1 s 1 LCD_PulseEnable ]
+{
+"13
+} 0
+"367 /home/thabang/Embedded/MPLABXProjects/PIC18VoltageSamplerV2.X/newmain.c
+[v _EUSART_TransmitString EUSART_TransmitString `(v  1 e 1 0 ]
+{
+"368
+[v EUSART_TransmitString@i i `i  1 a 2 2 ]
+"367
+[v EUSART_TransmitString@a a `*.30uc  1 p 1 1 ]
+"372
+} 0
+"362
+[v _EUSART_TransmitChar EUSART_TransmitChar `(v  1 e 1 0 ]
+{
+[v EUSART_TransmitChar@data data `uc  1 p 1 wreg ]
+[v EUSART_TransmitChar@data data `uc  1 p 1 wreg ]
+[v EUSART_TransmitChar@data data `uc  1 p 1 0 ]
+"365
+} 0
+"123
+[v _ISR ISR `IIH(v  1 e 1 0 ]
+{
+"162
+} 0
